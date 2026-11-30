@@ -16,14 +16,14 @@ Alternatively, a single-file executable of peycoder can be downloaded from a Git
 
 Dependencies
 --
-- **PySide2**: Qt for Python
+- **PySide6**: Qt for Python
 - **opencv-python-headless**: Computer vision library used to read videos   
 - **timecode**: library for SMTPE timecode computations
 - **PyAudio**: library used to playback audio
 - **sortedcontainers**: data structures which maintain sort order
 - **python-dateutil**: date utilities
+- **av**: ffmpeg libraries used to extract audio from videos
 
-additionally, **ffmpeg** should be installed and in the path. 
 
 Citing Peyecoder
 --

@@ -27,8 +27,8 @@ class VideoAudioPlayer:
     def set_video_source(self, video_source, frame_rate):
         if self.audio_player:
             self.cleanup()
-        ffmpeg_command = self.parent.settings.value('ffmpeg', 'ffmpeg')
-        self.audio_filename = extract_sound(video_source, ffmpeg_command)
+        #ffmpeg_command = self.parent.settings.value('ffmpeg', 'ffmpeg')
+        self.audio_filename = extract_sound(video_source) #, ffmpeg_command)
         self.audio_player = AudioPlayer(self.audio_filename, frame_rate)
 
     def cleanup(self):
