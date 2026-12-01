@@ -6,14 +6,20 @@ build-backend = "setuptools.build_meta"
 name = "peyecoder"
 dynamic = ["version"]
 dependencies = [
-    'av',
-    'numpy',
-    'opencv-python-headless',
+    "av==19.0.2",
+    "numpy==2.5.5",
+    "opencv-python-headless==5.1.0.95",
     'PyAudio',
-    'PySide6',
-    'python-dateutil',
-    'sortedcontainers',
-    'timecode'
+    "pyside6==6.12.0",
+    "pyside6-addons==6.12.0",
+    "pyside6-essentials==6.12.0",
+    "pyside6-pdf==6.12.0.140",
+    "pyside6-webengine==6.12.0.140",
+    "python-dateutil==4.0.0",
+    "shiboken6==6.12.0",
+    "sortedcontainers==2.4.0",
+    "timecode==1.5.1",
+    "tzdata==2026.6",
 ]
 requires-python = ">=3.12"
 authors = [
@@ -29,8 +35,8 @@ classifiers = [
         "Operating System :: OS Independent",
     ]
 
-[tool.setuptools.dynamic]
-version = {attr = "peyecoder.version"}
+#[tool.setuptools.dynamic]
+#version = {attr = "peyecoder.version"}
 
 [project.urls]
 Homepage = "https://github.com/rholson1/peyecoder"
