@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools", "peyecoder"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peyecoder"
+dynamic = ["version"]
+dependencies = [
+    'av',
+    'numpy',
+    'opencv-python-headless',
+    'PyAudio',
+    'PySide6',
+    'python-dateutil',
+    'sortedcontainers',
+    'timecode'
+]
+requires-python = ">=3.12"
+authors = [
+    {name = "Rob Olson", email = "rolson@waisman.wisc.edu"}
+]
+description = "Software for coding eye movements"
+readme = "README.md"
+license = "MIT"
+classifiers = [
+        "Development Status :: 5 - Production/Stable",
+        "Intended Audience :: Science/Research",
+        "Programming Language :: Python :: 3",
+        "Operating System :: OS Independent",
+    ]
+
+[tool.setuptools.dynamic]
+version = {attr = "peyecoder.version"}
+
+[project.urls]
+Homepage = "https://github.com/rholson1/peyecoder"
+
+[project.gui-scripts]
+peyecoder-gui = "peyecoder.gui:run"
